@@ -1,0 +1,32 @@
+{ "frames": {
+   "wall1-sheet.png": {
+    "frame": { "x": 0, "y": 0, "w": 227, "h": 218 },
+    "rotated": false,
+    "trimmed": false,
+    "spriteSourceSize": { "x": 0, "y": 0, "w": 227, "h": 218 },
+    "sourceSize": { "w": 227, "h": 218 },
+    "duration": 100
+   }
+ },
+ "meta": {
+  "app": "https://www.aseprite.org/",
+  "version": "1.3.17.2-x64",
+  "image": "wall1-sheet.png",
+  "format": "RGBA8888",
+  "size": { "w": 227, "h": 218 },
+  "scale": "1",
+  "frameTags": [
+  ],
+  "layers": [
+   { "name": "Layer", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 2", "opacity": 255, "blendMode": "normal" },
+   { "name": "Layer 1", "opacity": 255, "blendMode": "normal" }
+  ],
+  "slices": [
+   { "name": "Slice 4", "color": "#0000ffff", "keys": [{ "frame": 0, "bounds": {"x": 1, "y": 217, "w": 10, "h": 1 } }] },
+   { "name": "Slice 3", "color": "#0000ffff", "keys": [{ "frame": 0, "bounds": {"x": 220, "y": 1, "w": 2, "h": 184 } }] },
+   { "name": "Slice 2", "color": "#0000ffff", "keys": [{ "frame": 0, "bounds": {"x": 83, "y": 0, "w": 65, "h": 214 } }] },
+   { "name": "Slice 1", "color": "#0000ffff", "keys": [{ "frame": 0, "bounds": {"x": 1, "y": 0, "w": 75, "h": 217 } }] }
+  ]
+ }
+}
